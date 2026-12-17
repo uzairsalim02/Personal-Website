@@ -31,7 +31,7 @@ export const hero = {
   credentials: [
     "MBA (Co-op) Candidate, Laurier",
     "BSc Computer Science, Western",
-    "Founder, PulseStack AI",
+    "Product development & process improvement",
   ],
 };
 

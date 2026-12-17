@@ -19,7 +19,7 @@ All copy and facts live in `content/`; components and pages only handle layout.
 | --- | --- |
 | `content/site.ts` | Name, links (LinkedIn, GitHub, optional email), navigation, homepage hero, homepage metrics, education, contact text |
 | `content/about.ts` | About page intro, capabilities ("Applied" vs "Learning"), interests and books |
-| `content/experience.ts` | Experience entries (recent and earlier) |
+| `content/experience.ts` | Experience entries: Professional experience, and Entrepreneurship & leadership |
 | `content/projects.ts` | Case studies (`/projects/<slug>`), featured homepage projects and "earlier projects" links |
 | `content/types.ts` | Types for the above |
 
@@ -32,7 +32,7 @@ Shared components: `components/ui.tsx` (container, section, buttons, status badg
 
 ## Before publishing
 
-- Confirm the PulseStack AI start date (site shows May 2025 – Present).
+- Confirm the PulseStack AI start date (site shows Co-Founder, Part-time, May 2025 – Present).
 - Confirm the Rapid Access Pediatrics title and start month (site shows "Operations & Process Improvement Analyst", May 2025 – August 2026; LinkedIn shows June 2025).
 - Confirm the Aura-Chart and teaching assistant demo videos are public, current and free of patient data, then set `verified: true`.
 - Confirm which Aura-Q features already work versus planned.

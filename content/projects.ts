@@ -14,10 +14,10 @@ export const projects: Project[] = [
     problemShort: "Physicians lost hours each day to documentation, and generic AI notes didn't match how clinics already write.",
     status: { label: "Deployed · Multiple clinics", tone: "live" },
     context: "Built through PulseStack AI",
-    role: "Founder: discovery, requirements and product development",
+    role: "Customer discovery, product requirements and solution design",
     cardSignal: { value: "5 clinics", label: "adopted PulseStack AI's documentation product" },
     overview:
-      "Aura-Chart is a lightweight AI scribe that drafts encounter notes in the format a clinic already uses. I led it from discovery through delivery as founder of PulseStack AI, and it is now used in multiple clinics.",
+      "Aura-Chart is a lightweight AI scribe that drafts encounter notes in the format a clinic already uses. I led customer discovery, turned physician documentation patterns into product requirements and configurable templates, and supported adoption. It is now used in multiple clinics.",
     problem: [
       "Physicians spent a significant part of each day documenting patient encounters by hand, often reconstructing notes after the visit.",
       "Off-the-shelf AI notes didn't reliably follow each clinic's established format and documentation requirements. Physicians had to rewrite them, which made adoption difficult and cancelled out much of the time saved.",

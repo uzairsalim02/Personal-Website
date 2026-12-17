@@ -3,25 +3,7 @@ import type { ExperienceEntry } from "./types";
 // Dates and the Rapid Access Pediatrics title are pending confirmation;
 // see the notes in README.md before publishing.
 
-export const currentExperience: ExperienceEntry[] = [
-  {
-    role: "Founder",
-    organization: "PulseStack AI",
-    period: "May 2025 – Present",
-    focus: "Product and technology: discovering requirements, building AI-enabled workflow products and supporting adoption across clients.",
-    bullets: [
-      "Founded and developed AI-enabled workflow products, including Aura-Chart (documentation assistance) and Aura-Triage (document processing and administrative workflow integration).",
-      "Conducted 12 client discovery calls with physicians and clinic staff, translating their needs into product features that supported adoption across five clinics.",
-      "Designed configurable AI workflows and third-party API integrations to fit different client requirements and existing business systems.",
-      "Coordinated product, engineering and sales activities, balancing development priorities with customer feedback and go-to-market planning.",
-      "Built product analytics dashboards tracking feature usage and session duration to guide prioritization.",
-      "Designed cloud infrastructure around data residency, encryption and vendor data protection requirements.",
-    ],
-    related: [
-      { label: "Aura-Chart case study", href: "/projects/aura-chart" },
-      { label: "Aura-Triage case study", href: "/projects/aura-triage" },
-    ],
-  },
+export const professionalExperience: ExperienceEntry[] = [
   {
     role: "Operations & Process Improvement Analyst",
     organization: "Rapid Access Pediatrics",
@@ -51,25 +33,44 @@ export const currentExperience: ExperienceEntry[] = [
       "Reduced manual QA effort by 30% and shortened feedback cycles by 50% by building automated unit, integration and regression test suites.",
     ],
   },
-];
-
-export const earlierExperience: ExperienceEntry[] = [
-  {
-    role: "Developer Team Lead",
-    organization: "Western Developer's Society",
-    period: "October 2022 – April 2023",
-    bullets: [
-      "Led a developer team building a website for a local London, Ontario business, coordinating requirements, weekly meetings and deadlines.",
-      "Managed the shared GitHub repository, reviewed pull requests and supported teammates during development.",
-    ],
-  },
   {
     role: "Research Assistant",
     organization: "Durham College AI Hub",
     period: "June 2022 – September 2022",
+    compact: true,
     bullets: [
       "Contributed to the Brantford Bot project by mapping user journeys and communicating UX requirements between the clinic stakeholder and developers.",
       "Ran structured user acceptance testing, documenting issues in Excel to support defect resolution.",
+    ],
+  },
+];
+
+export const entrepreneurshipLeadership: ExperienceEntry[] = [
+  {
+    role: "Co-Founder",
+    organization: "PulseStack AI",
+    period: "May 2025 – Present",
+    employmentType: "Part-time",
+    focus: "A part-time venture building AI-enabled workflow products for clinics, from customer discovery through adoption.",
+    bullets: [
+      "Led customer discovery through 12 calls with physicians and clinic staff, translating their needs into product requirements for Aura-Chart (documentation assistance) and Aura-Triage (referral workflow integration).",
+      "Designed configurable workflows and third-party integrations that fit each client's existing systems, data residency and encryption requirements.",
+      "Supported product adoption across five clinics, using usage analytics and customer feedback to prioritize improvements.",
+      "Coordinated product, engineering and sales activities to balance development priorities with customer needs.",
+    ],
+    related: [
+      { label: "Aura-Chart case study", href: "/projects/aura-chart" },
+      { label: "Aura-Triage case study", href: "/projects/aura-triage" },
+    ],
+  },
+  {
+    role: "Developer Team Lead",
+    organization: "Western Developer's Society",
+    period: "October 2022 – April 2023",
+    compact: true,
+    bullets: [
+      "Led a developer team building a website for a local London, Ontario business, coordinating requirements, weekly meetings and deadlines.",
+      "Managed the shared GitHub repository, reviewed pull requests and supported teammates during development.",
     ],
   },
 ];

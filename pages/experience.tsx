@@ -2,7 +2,7 @@ import ContactBlock from "../components/ContactBlock";
 import ExperienceItem from "../components/ExperienceItem";
 import Seo from "../components/Seo";
 import { PageHeader, Section, TextLink } from "../components/ui";
-import { currentExperience, earlierExperience } from "../content/experience";
+import { entrepreneurshipLeadership, professionalExperience } from "../content/experience";
 
 export default function Experience() {
   return (
@@ -10,31 +10,32 @@ export default function Experience() {
       <Seo
         title="Experience"
         path="/experience"
-        description="Experience of Uzair Salim: Founder of PulseStack AI, Operations & Process Improvement Analyst at Rapid Access Pediatrics, and Software Engineer Intern at AudienceView."
+        description="Experience of Uzair Salim: Operations & Process Improvement Analyst at Rapid Access Pediatrics, Software Engineer Intern at AudienceView, and part-time Co-Founder of PulseStack AI."
       />
       <PageHeader
         title="Experience"
         intro={
           <>
-            My two most recent roles overlap. At PulseStack AI I built the products; at Rapid Access Pediatrics I used them to
-            improve how one clinic operates, and measured the results there. Education is on the{" "}
+            Professional experience in operations, process improvement and software delivery, alongside entrepreneurial and
+            leadership work. My role at Rapid Access Pediatrics overlapped with my part-time work at PulseStack AI: the clinic
+            results below were measured at Rapid Access Pediatrics. Education is on the{" "}
             <TextLink href="/about#education">About page</TextLink>.
           </>
         }
       />
 
-      <Section id="recent" title="Recent experience">
+      <Section id="professional" title="Professional experience">
         <div>
-          {currentExperience.map((e) => (
+          {professionalExperience.map((e) => (
             <ExperienceItem key={e.organization} entry={e} />
           ))}
         </div>
       </Section>
 
-      <Section id="earlier" title="Earlier experience" className="border-t border-line bg-surface">
+      <Section id="entrepreneurship" title="Entrepreneurship & leadership" className="border-t border-line bg-surface">
         <div>
-          {earlierExperience.map((e) => (
-            <ExperienceItem key={e.organization} entry={e} compact />
+          {entrepreneurshipLeadership.map((e) => (
+            <ExperienceItem key={e.organization} entry={e} />
           ))}
         </div>
       </Section>

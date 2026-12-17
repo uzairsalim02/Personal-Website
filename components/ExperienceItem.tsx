@@ -2,11 +2,13 @@ import Link from "next/link";
 import type { ExperienceEntry } from "../content/types";
 import { Arrow } from "./ui";
 
-export default function ExperienceItem({ entry, compact = false }: { entry: ExperienceEntry; compact?: boolean }) {
+export default function ExperienceItem({ entry }: { entry: ExperienceEntry }) {
+  const compact = entry.compact ?? false;
   return (
     <article className="grid gap-3 border-t border-line py-8 first:border-t-0 first:pt-0 md:grid-cols-[minmax(0,15rem)_minmax(0,1fr)] md:gap-10">
       <div className="text-sm text-muted">
         <p className="font-medium text-ink/80">{entry.period}</p>
+        {entry.employmentType && <p className="mt-1 font-medium text-ink/80">{entry.employmentType}</p>}
         {entry.location && <p className="mt-1">{entry.location}</p>}
       </div>
       <div className="min-w-0">

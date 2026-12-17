@@ -3,7 +3,7 @@ import ContactBlock from "../components/ContactBlock";
 import ProjectCard from "../components/ProjectCard";
 import Seo from "../components/Seo";
 import { Arrow, ButtonLink, Container, MetricGrid, Section, TextLink } from "../components/ui";
-import { currentExperience } from "../content/experience";
+import { entrepreneurshipLeadership, professionalExperience } from "../content/experience";
 import { featuredSlugs, projects } from "../content/projects";
 import { education, hero, links, method, selectedImpact, site } from "../content/site";
 
@@ -11,7 +11,8 @@ const featured = featuredSlugs
   .map((slug) => projects.find((p) => p.slug === slug))
   .filter((p): p is (typeof projects)[number] => Boolean(p));
 
-const currentRoles = currentExperience.slice(0, 2);
+// Most recent professional role first, then the part-time venture.
+const recentRoles = [professionalExperience[0], entrepreneurshipLeadership[0]];
 
 export default function Home() {
   return (
@@ -120,14 +121,17 @@ export default function Home() {
             </p>
           </div>
           <div>
-            <h3 className="text-sm font-semibold uppercase tracking-wide text-muted">Recent roles</h3>
+            <h3 className="text-sm font-semibold uppercase tracking-wide text-muted">Recent experience</h3>
             <ul className="mt-5 space-y-6">
-              {currentRoles.map((r) => (
+              {recentRoles.map((r) => (
                 <li key={r.organization}>
                   <p className="font-semibold text-ink">
                     {r.role}, {r.organization}
                   </p>
-                  <p className="mt-1 text-[15px] text-muted">{r.period}</p>
+                  <p className="mt-1 text-[15px] text-muted">
+                    {r.employmentType ? `${r.employmentType} · ` : ""}
+                    {r.period}
+                  </p>
                 </li>
               ))}
             </ul>
