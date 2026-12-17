@@ -84,7 +84,11 @@ export type ExperienceEntry = {
   role: string;
   organization: string;
   period: string;
+  /** e.g. "Part-time"; shown wherever the role's dates are shown. */
+  employmentType?: string;
   location?: string;
+  /** Render with smaller type, for older entries. */
+  compact?: boolean;
   /** One line on the angle this role covers. */
   focus?: string;
   bullets: string[];

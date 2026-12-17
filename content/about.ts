@@ -1,7 +1,8 @@
 export const aboutIntro = [
   "I'm Uzair, an MBA candidate at Wilfrid Laurier University and a computer science graduate from Western University. I'm interested in where business, people and technology meet: how organizations make decisions, how their processes work, and how technology can make those processes better.",
-  "Computer science taught me how to build systems. PulseStack AI taught me to start with the client's problem rather than the technology: translating workflow needs into products, working directly with users and coordinating development. My work with Rapid Access Pediatrics gave me firsthand experience in business operations, from spotting manual documentation bottlenecks to redesigning a fragmented administrative process.",
-  "The MBA is broadening that experience with operations, analytics, strategy and management. I want to work in roles where I can connect business requirements, user needs and technical implementation.",
+  "Most of my practical experience is in operations and process improvement. At Rapid Access Pediatrics I identified manual documentation as a bottleneck, redesigned a referral intake process spread across four disconnected systems, and measured the results within the clinic. Before that, as a software engineer intern at AudienceView, I worked with product and engineering teams to scope and deliver features for an enterprise ticketing platform.",
+  "Alongside that work, I co-founded PulseStack AI as a part-time venture. It taught me to start with the customer's problem rather than the technology: running discovery calls, writing product requirements, designing solutions and supporting adoption across five clinics. My computer science background helps me work closely with engineers and judge what is practical to build.",
+  "The MBA is broadening that experience with operations, analytics, strategy and management. I'm pursuing roles at the intersection of business and technology, where I can connect business requirements, user needs and technical implementation.",
 ];
 
 export type Capability = {
